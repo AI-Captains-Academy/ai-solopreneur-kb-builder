@@ -1,6 +1,6 @@
 # 2.1 Discover True North
 
-I'm working through the AI Captains course and need to define my True North—my 30-second business direction.
+I need to define my True North—my 30-second business direction.
 
 This is the foundation of my knowledge base. Every future AI output will reference this, so I want to get it right (or at least started—I know it can evolve).
 
