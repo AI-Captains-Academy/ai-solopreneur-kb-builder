@@ -4,6 +4,8 @@ Format everything we've created in this conversation into a complete markdown fi
 
 **File name:** 00-avatar-profile.md
 
+**Start with:** my True North statement, as we wrote it at the start of this conversation, above the Avatar Overview.
+
 **Include these sections:**
 
 1. **Avatar Overview** (name/description at the top)

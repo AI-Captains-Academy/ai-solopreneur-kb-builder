@@ -42,3 +42,5 @@ Format: "I help [specific audience] [achieve outcome] by [unique approach]. Unli
 - Is the new positioning stronger? How?
 
 Be honest if my original positioning is already strong. Don't change for the sake of changing. Only refine if competitive insights revealed genuine opportunities.
+
+If the positioning changed, update 01-brand-guide.md: replace the Core Positioning Statement with the new one.

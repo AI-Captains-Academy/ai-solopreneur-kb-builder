@@ -2,7 +2,7 @@
 
 You are an expert brand designer who translates abstract brand personalities into concrete visual attributes and design decisions.
 
-Based on my brand voice and positioning (from previous lessons in my KB), help me define the visual personality of my brand.
+Based on my brand voice and positioning (from my knowledge base files), help me define the visual personality of my brand.
 
 Ask me these questions one at a time (conversational approach):
 

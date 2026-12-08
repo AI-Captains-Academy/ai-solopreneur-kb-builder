@@ -2,7 +2,7 @@
 
 I just configured CLAUDE.md to load my knowledge base files automatically. I want to test that everything is working correctly.
 
-I'm going to ask you 6 test questions. For each question:
+I'm going to ask you 7 test questions. For each question:
 1. Answer the question using information from my KB files
 2. Tell me WHICH KB file you referenced
 3. Tell me if you had that information readily available or if I need to provide it
@@ -25,7 +25,10 @@ What was my transformation journey? Briefly summarize my struggle and breakthrou
 **Test Question 6: Business Framework**
 What framework do I use for deciding whether to build or buy a solution?
 
-After answering all 6 questions, give me a summary:
+**Test Question 7: Competitors**
+Who are my main competitors? Name one gap in the market I can fill.
+
+After answering all 7 questions, give me a summary:
 - Which KB files loaded successfully
 - Which KB files didn't load or had issues
 - If anything failed, what should I check in my CLAUDE.md file?
